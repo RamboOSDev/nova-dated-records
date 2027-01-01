@@ -16,7 +16,7 @@ Inside the project itself, the frozen detector carries its own signature: **RULE
 The commit history of this repository is the public timestamp of this publication (1 January 2027).
 
 ### How to verify
-- Every quote and date in this repository was extracted from `conversations.json` inside `conversations-000.zip` and checked programmatically as a verbatim substring of the source message, with its recorded timestamp.
+- Quotes and dates from my chats come from `conversations.json` inside `conversations-000.zip`; the dated chat quotes were checked against the source messages, and quotes written in Arabic are given in translation. Project dates come from `projects-000.zip`, and GitHub dates and counts from my GitHub record.
 - Anyone who obtains the export files can recompute the SHA-256 hashes and confirm they match the table above, byte for byte.
 - The raw export is not published: it contains my family's private life beyond Nova. The full Nova chats can be shown to any serious reviewer on request.
 
@@ -37,11 +37,13 @@ Each item below was checked against Anthropic's own pages:
 | Self-building system | 29 Apr 2026 — definition in my own words | "When AI builds itself", 4 Jun 2026 | 36 |
 | Self-improvement architecture | 7–14 May 2026 — Nova Brain OS review (directed) | "When AI builds itself", 4 Jun 2026 | 21–28 |
 | Formal trust platform | 19 Jun 2026 — platform design (directed) | Formal verification research, 22 Oct 2026 | 125 |
-| Reflexive self-improvement | 15 Jun 2026 — design document (directed) | RSI working paper, 10 Dec 2026 | 178 |
+| Reflexive self-improvement | 15 Jun 2026 — design document (directed; 16 Jun in Brussels) | RSI working paper, 10 Dec 2026 | 178 |
+
+*Notes on the table: the two "own words" rows are my 1 April reply in a chat about the WeNova app and my 29 April definition of a trading system — full context is in the README timeline. The "formal trust platform" row lines up my platform design with Anthropic's verification research by date and theme only; they are different works.*
 
 ## 4. In fairness — what this evidence does NOT show
 
 - None of Anthropic's publications mention Nova or me.
 - The general concepts are older than both of us: recursive self-improvement dates to I. J. Good (1965); error-learning loops appear in public research (e.g., Reflexion, 2023); Anthropic itself wrote about agent memory before my chats.
 - Some formulations in my chats were first suggested by the assistant, or came from plans and replies I relayed and adopted (including a ChatGPT plan). Where that is the case, the timeline in the README says so, item by item.
-- No evidence available to me shows a channel by which Anthropic took anything from my chats. What the record does show is: **the design family was documented, under my direction and partly in my own words, on Anthropic's own platform, months before the related publications.** That is the fact pattern behind my questions — nothing more, and nothing less.
+- No evidence available to me shows a channel by which Anthropic took anything from my chats. What the record does show is: **the design family was documented, under my direction and partly in my own words, on Anthropic's own platform, before the related publications — in most cases by months; in one case (Brain OS) by three weeks.** That is the fact pattern behind my questions — nothing more, and nothing less.
