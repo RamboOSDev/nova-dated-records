@@ -1,1 +1,47 @@
-IyBFdmlkZW5jZSDigJQgcmVzZWFyY2gsIHNpZ25hdHVyZXMsIGFuZCBob3cgdG8gdmVyaWZ5CgojIyAxLiBUaGUgc2lnbmF0dXJlcyAoU0hBLTI1NikKClRoZSBhcmNoaXZlIGlzIG15IG9mZmljaWFsIENsYXVkZS5haSBkYXRhIGV4cG9ydCwgcmVxdWVzdGVkIGZyb20gQW50aHJvcGljIGFuZApkb3dubG9hZGVkIG9uICoqMSBKYW51YXJ5IDIwMjcqKi4gSXRzIGZvdXIgZmlsZXMsIHdpdGggc2l6ZXMgYW5kIFNIQS0yNTYgaGFzaGVzOgoKfCBGaWxlIHwgU2l6ZSAoYnl0ZXMpIHwgU0hBLTI1NiB8CnwtLS18LS0tfC0tLXwKfCBjb252ZXJzYXRpb25zLTAwMC56aXAgfCAzNCw2ODIsNjEwIHwgYDI2NjcxYjFjODE2MGJhMjJmOWQzNDJiYzk2NDRkYjhhYWQ3MGU4MzNjNWE4Mzk0MjcyNjc2N2IwYzQ1MzkwZDNgIHwKfCBwcm9qZWN0cy0wMDAuemlwIHwgOSwzMzAgfCBgYmM1ZGE2MGEyYzVjNjA3ZjdiYTg0YzBlZWYzZGE4ZjRlMGM4ODhmMjA5NzhlNTdhOThlNDUyOTY1NzhiZGZkOWAgfAp8IHJlZmxlY3Rpb25zLTAwMC56aXAgfCA0MjMgfCBgNzExYzE2NDUyMDUyODVmMmMwYWJiNjViZjNiMjJlMzJhNWExYzI1Y2EzOWNlODA3OTA5YWJiNjNkYjExZWQ1MGAgfAp8IGxpZ2h0X21ldGFkYXRhLTAwMC56aXAgfCAzLDQ1NCB8IGBjYzdmNTVhZGUzNjQ2MmQxZGZhOTVhNzFhYjE3MTFiZWJhYWE4ZWQ4Yjk5ZjE5ZDlmZGRiMDhmOGUzNmFkYjIzYCB8CgpJbnNpZGUgdGhlIHByb2plY3QgaXRzZWxmLCB0aGUgZnJvemVuIGRldGVjdG9yIGNhcnJpZXMgaXRzIG93biBzaWduYXR1cmU6CioqUlVMRVNFVF9IQVNIKiogYGU3YzEyMjBmYWRhMjA5MTg4ZjZjN2QzNDdiZGI5NzQ3NjNjZDM2YmU4ODc1NDBmNjk5NjQxYjEwYWU2NWIyMDRgCihzZWUgYHByb2plY3QvQ0xBVURFLm1kYCkuCgpUaGUgY29tbWl0IGhpc3Rvcnkgb2YgdGhpcyByZXBvc2l0b3J5IGlzIHRoZSBwdWJsaWMgdGltZXN0YW1wIG9mIHRoaXMgcHVibGljYXRpb24uCgojIyMgSG93IHRvIHZlcmlmeQotIEV2ZXJ5IHF1b3RlIGFuZCBkYXRlIGluIHRoaXMgcmVwb3NpdG9yeSB3YXMgZXh0cmFjdGVkIGZyb20gYGNvbnZlcnNhdGlvbnMuanNvbmAKICBpbnNpZGUgYGNvbnZlcnNhdGlvbnMtMDAwLnppcGAgYW5kIGNoZWNrZWQgcHJvZ3JhbW1hdGljYWxseSBhcyBhIHZlcmJhdGltCiAgc3Vic3RyaW5nIG9mIHRoZSBzb3VyY2UgbWVzc2FnZSwgd2l0aCBpdHMgcmVjb3JkZWQgdGltZXN0YW1wLgotIEFueW9uZSB3aG8gb2J0YWlucyB0aGUgZXhwb3J0IGZpbGVzIGNhbiByZWNvbXB1dGUgdGhlIFNIQS0yNTYgaGFzaGVzIGFuZAogIGNvbmZpcm0gdGhleSBtYXRjaCB0aGUgdGFibGUgYWJvdmUsIGJ5dGUgZm9yIGJ5dGUuCi0gVGhlIHJhdyBleHBvcnQgaXMgbm90IHB1Ymxpc2hlZDogaXQgY29udGFpbnMgbXkgZmFtaWx5J3MgcHJpdmF0ZSBsaWZlIGJleW9uZAogIE5vdmEuIFRoZSBmdWxsIE5vdmEgY2hhdHMgY2FuIGJlIHNob3duIHRvIGFueSBzZXJpb3VzIHJldmlld2VyIG9uIHJlcXVlc3QuCgojIyAyLiBUaGUgcmVzZWFyY2gg4oCUIEFudGhyb3BpYydzIHB1YmxpY2F0aW9ucyAodmVyaWZpZWQpCgpFYWNoIGl0ZW0gYmVsb3cgd2FzIGNoZWNrZWQgYWdhaW5zdCBBbnRocm9waWMncyBvd24gcGFnZXM6CgotICoqNCBKdW4gMjAyNioqIOKAlCAiV2hlbiBBSSBidWlsZHMgaXRzZWxmIiAoQW50aHJvcGljIEluc3RpdHV0ZSk6CiAgYW50aHJvcGljLmNvbS9pbnN0aXR1dGUvcmVjdXJzaXZlLXNlbGYtaW1wcm92ZW1lbnQg4oCUIG9uIEFJIGFscmVhZHkgc3BlZWRpbmcgdXAKICBBSSBkZXZlbG9wbWVudCBhbmQgdGhlIHByb3NwZWN0IG9mIHJlY3Vyc2l2ZSBzZWxmLWltcHJvdmVtZW50LgotICoqMjIgT2N0IDIwMjYqKiDigJQgRm9ybWFsIHZlcmlmaWNhdGlvbiByZXNlYXJjaDogdXNpbmcgQ2xhdWRlIHRvIG1ha2UgZm9ybWFsCiAgc29mdHdhcmUgdmVyaWZpY2F0aW9uIGZlYXNpYmxlIGF0IGEgbXVjaCBsYXJnZXIgc2NhbGUgKHNlY3VyaXR5IHByb3BlcnRpZXMKICBwcm92ZW4gZm9yIDEwMCsgb3Blbi1zb3VyY2UgbGlicmFyaWVzKToKICBhbnRocm9waWMuY29tL3Jlc2VhcmNoL2Zvcm1hbC12ZXJpZmljYXRpb24KLSAqKjEwIERlYyAyMDI2Kiog4oCUIEFudGhyb3BpYyBJbnN0aXR1dGUgd29ya2luZyBwYXBlciBvbiByZWN1cnNpdmUKICBzZWxmLWltcHJvdmVtZW50IChSU0kgV29ya2luZyBQYXBlciAyMDI2LTA0KToKICBhbnRocm9waWMuY29tL3Jlc2VhcmNoL3dvcmtpbmctcGFwZXJzCi0gKioxNyBEZWMgMjAyNioqIOKAlCBSYXR0bGUgcmVsZWFzZWQ6IGEgbGFuZ3VhZ2UgZm9yIGVuZC10by1lbmQgcHJvZ3JhbQogIHZlcmlmaWNhdGlvbjogZ2l0aHViLmNvbS9hbnRocm9waWNzL3JhdHRsZQoKIyMgMy4gVGhlIGNvbXBhcmlzb24g4oCUIG15IGRhdGVkIHJlY29yZCB2cy4gdGhlaXIgcHVibGljYXRpb24KCnwgVGhlbWUgfCBNeSBkYXRlZCByZWNvcmQgKGZyb20gdGhlIGV4cG9ydCkgfCBBbnRocm9waWMncyBwdWJsaWNhdGlvbiB8IEdhcCB8CnwtLS18LS0tfC0tLXwtLS18CnwgU2VsZi1idWlsZGluZyBzeXN0ZW0gfCAxIEFwciAyMDI2IOKAlCBnb2FscyBpbiBteSBvd24gd29yZHMgfCAiV2hlbiBBSSBidWlsZHMgaXRzZWxmIiwgNCBKdW4gMjAyNiB8IDY0IGRheXMgfAp8IFNlbGYtYnVpbGRpbmcgc3lzdGVtIHwgMjkgQXByIDIwMjYg4oCUIGRlZmluaXRpb24gaW4gbXkgb3duIHdvcmRzIHwgIldoZW4gQUkgYnVpbGRzIGl0c2VsZiIsIDQgSnVuIDIwMjYgfCAzNiBkYXlzIHwKfCBTZWxmLWltcHJvdmVtZW50IGFyY2hpdGVjdHVyZSB8IDE0IE1heSAyMDI2IOKAlCBOb3ZhIEJyYWluIE9TIHJldmlldyAoZGlyZWN0ZWQpIHwgIldoZW4gQUkgYnVpbGRzIGl0c2VsZiIsIDQgSnVuIDIwMjYgfCAyMSBkYXlzIHwKfCBQcm9vZiBjaGFpbnMgfCAyOSBBcHIgMjAyNiDigJQgbm92YS10cnV0aCArIHByb29mX2NoYWluIChwbGFuIGFkb3B0ZWQgZnJvbSBDbGF1ZGUncyByZXBsaWVzKSB8IEZvcm1hbCB2ZXJpZmljYXRpb24gcmVzZWFyY2gsIDIyIE9jdCAyMDI2IHwgMTc2IGRheXMgfAp8IEZvcm1hbCB0cnVzdCBwbGF0Zm9ybSB8IDE5IEp1biAyMDI2IOKAlCBwbGF0Zm9ybSBkZXNpZ24gKGRpcmVjdGVkKSB8IEZvcm1hbCB2ZXJpZmljYXRpb24gcmVzZWFyY2gsIDIyIE9jdCAyMDI2IHwgMTI1IGRheXMgfAp8IFJlZmxleGl2ZSBzZWxmLWltcHJvdmVtZW50IHwgMTUgSnVuIDIwMjYg4oCUIGRlc2lnbiBkb2N1bWVudCAoZGlyZWN0ZWQpIHwgUlNJIHdvcmtpbmcgcGFwZXIsIDEwIERlYyAyMDI2IHwgMTc4IGRheXMgfAoKIyMgNC4gSW4gZmFpcm5lc3Mg4oCUIHdoYXQgdGhpcyBldmlkZW5jZSBkb2VzIE5PVCBzaG93CgotIE5vbmUgb2YgQW50aHJvcGljJ3MgcHVibGljYXRpb25zIG1lbnRpb24gTm92YSBvciBtZS4KLSBUaGUgZ2VuZXJhbCBjb25jZXB0cyBhcmUgb2xkZXIgdGhhbiBib3RoIG9mIHVzOiByZWN1cnNpdmUgc2VsZi1pbXByb3ZlbWVudAogIGRhdGVzIHRvIEkuIEouIEdvb2QgKDE5NjUpOyBlcnJvci1sZWFybmluZyBsb29wcyBhcHBlYXIgaW4gcHVibGljIHJlc2VhcmNoCiAgKGUuZy4sIFJlZmxleGlvbiwgMjAyMyk7IEFudGhyb3BpYyBpdHNlbGYgd3JvdGUgYWJvdXQgYWdlbnQgbWVtb3J5IGJlZm9yZSBteQogIGNoYXRzLgotIFNvbWUgZm9ybXVsYXRpb25zIGluIG15IGNoYXRzIHdlcmUgZmlyc3Qgc3VnZ2VzdGVkIGJ5IHRoZSBhc3Npc3RhbnQsIG9yIGNhbWUKICBmcm9tIENsYXVkZSAvIENsYXVkZSBDb2RlIHJlcGxpZXMgdGhhdCBJIHJlbGF5ZWQgYW5kIGFkb3B0ZWQuIFdoZXJlIHRoYXQgaXMKICB0aGUgY2FzZSwgdGhlIHRpbWVsaW5lIGluIHRoZSBSRUFETUUgc2F5cyBzbywgaXRlbSBieSBpdGVtLgotIE5vIGV2aWRlbmNlIGF2YWlsYWJsZSB0byBtZSBzaG93cyBhIGNoYW5uZWwgYnkgd2hpY2ggQW50aHJvcGljIHRvb2sgYW55dGhpbmcKICBmcm9tIG15IGNoYXRzLiBXaGF0IHRoZSByZWNvcmQgZG9lcyBzaG93IGlzOiAqKnRoZSBkZXNpZ24gZmFtaWx5IHdhcwogIGRvY3VtZW50ZWQsIHVuZGVyIG15IGRpcmVjdGlvbiBhbmQgcGFydGx5IGluIG15IG93biB3b3Jkcywgb24gQW50aHJvcGljJ3Mgb3duCiAgcGxhdGZvcm0sIG1vbnRocyBiZWZvcmUgdGhlIHJlbGF0ZWQgcHVibGljYXRpb25zLioqIFRoYXQgaXMgdGhlIGZhY3QgcGF0dGVybgogIGJlaGluZCBteSBxdWVzdGlvbnMg4oCUIG5vdGhpbmcgbW9yZSwgYW5kIG5vdGhpbmcgbGVzcy4K
+# Evidence — research, signatures, and how to verify
+
+## 1. The signatures (SHA-256)
+
+The archive is my official Claude.ai data export, requested from Anthropic and downloaded on **1 January 2027**. Its four files, with sizes and SHA-256 hashes:
+
+| File | Size (bytes) | SHA-256 |
+|---|---|---|
+| conversations-000.zip | 34,682,610 | `26671b1c8160ba22f9d342bc9644db8aad70e833c5a83942726767b0c45390d3` |
+| projects-000.zip | 9,330 | `bc5da60a2c5c607f7ba84c0eef3da8f4e0c888f20978e57a98e45296578bdfd9` |
+| reflections-000.zip | 423 | `711c1645205285f2c0abb65bf3b22e32a5a1c25ca39ce807909abb63db11ed50` |
+| light_metadata-000.zip | 3,454 | `cc7f55ade36462d1dfa95a71ab1711bebaaa8ed8b99f19d9fddb08f8e36adb23` |
+
+Inside the project itself, the frozen detector carries its own signature: **RULESET_HASH** `e7c1220fada209188f6c7d347bdb974763cd36be887540f699641b10ae65b204` (see `project/CLAUDE.md`). The hash identifies the frozen ruleset; the ruleset itself is not published here.
+
+The commit history of this repository is the public timestamp of this publication (1 January 2027).
+
+### How to verify
+- Every quote and date in this repository was extracted from `conversations.json` inside `conversations-000.zip` and checked programmatically as a verbatim substring of the source message, with its recorded timestamp.
+- Anyone who obtains the export files can recompute the SHA-256 hashes and confirm they match the table above, byte for byte.
+- The raw export is not published: it contains my family's private life beyond Nova. The full Nova chats can be shown to any serious reviewer on request.
+
+## 2. The research — Anthropic's publications (verified)
+
+Each item below was checked against Anthropic's own pages:
+
+- **4 Jun 2026** — "When AI builds itself" (Anthropic Institute), on AI already speeding up AI development and the prospect of recursive self-improvement: https://www.anthropic.com/institute/recursive-self-improvement
+- **22 Oct 2026** — Formal verification research: using Claude to make formal software verification feasible at a much larger scale: https://www.anthropic.com/research/formal-verification
+- **10 Dec 2026** — Anthropic Institute working paper on recursive self-improvement (RSI Working Paper 2026-04): https://www.anthropic.com/research/working-papers
+- **17 Dec 2026** — Rattle released: a language for end-to-end program verification: https://github.com/anthropics/rattle
+
+## 3. The comparison — my dated record vs. their publication
+
+| Theme | My dated record (from the export) | Anthropic's publication | Days between |
+|---|---|---|---|
+| Self-building system | 1 Apr 2026 — goals in my own words | "When AI builds itself", 4 Jun 2026 | 64 |
+| Self-building system | 29 Apr 2026 — definition in my own words | "When AI builds itself", 4 Jun 2026 | 36 |
+| Self-improvement architecture | 7–14 May 2026 — Nova Brain OS review (directed) | "When AI builds itself", 4 Jun 2026 | 21–28 |
+| Formal trust platform | 19 Jun 2026 — platform design (directed) | Formal verification research, 22 Oct 2026 | 125 |
+| Reflexive self-improvement | 15 Jun 2026 — design document (directed) | RSI working paper, 10 Dec 2026 | 178 |
+
+## 4. In fairness — what this evidence does NOT show
+
+- None of Anthropic's publications mention Nova or me.
+- The general concepts are older than both of us: recursive self-improvement dates to I. J. Good (1965); error-learning loops appear in public research (e.g., Reflexion, 2023); Anthropic itself wrote about agent memory before my chats.
+- Some formulations in my chats were first suggested by the assistant, or came from plans and replies I relayed and adopted (including a ChatGPT plan). Where that is the case, the timeline in the README says so, item by item.
+- No evidence available to me shows a channel by which Anthropic took anything from my chats. What the record does show is: **the design family was documented, under my direction and partly in my own words, on Anthropic's own platform, months before the related publications.** That is the fact pattern behind my questions — nothing more, and nothing less.
