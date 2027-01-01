@@ -1,1 +1,39 @@
-IyBOb3ZhIFByb2plY3Qg4oCUIENsYXVkZSBDb2RlIEFnZW50IEluc3RydWN0aW9ucwoKIyMgUHJvamVjdCBpZGVudGl0eQpOb3ZhIGluc3BlY3RzIGF1dGhvcml6YXRpb24gbG9naWMgaW4gU3VwYWJhc2UgYXBwbGljYXRpb25zLgpDb3JlIGRldGVjdG9yOiBgcmxzLWRlZmluZXItYXV0aHotY2hlY2tlcmAgKFYwLjMsIGZyb3plbikuCgojIyBNZXRob2RvbG9neSAoaW52aW9sYWJsZSkKLSBWZXJpZnkg4oaSIE1lYXN1cmUg4oaSIEZpeCDihpIgUmUtVmVyaWZ5Ci0gTm8gY2xhaW1zIHdpdGhvdXQgbWVhc3VyZWQgcHJlY2lzaW9uL3JlY2FsbAotIEZhbHNlIHBvc2l0aXZlcyBwdWJsaXNoZWQsIG5vdCBoaWRkZW4KLSBObyBzaGlwcGluZyBiZWZvcmUgb3V0LW9mLXNhbXBsZSBnZW5lcmFsaXphdGlvbiBwcm92ZW4KLSBUcnVzdCBSZWNlaXB0IGlzIHRoZSBwcm9kdWN0OyBob25lc3R5IGlzIHRoZSBtb2F0CgojIyBDdXJyZW50IHBoYXNlClN0YWdlIDEg4oCUIENhcHR1cmUgZW52aXJvbm1lbnQgZml4IChtaWdyYXRpb24gYXBwbHktc3VjY2VzcykuClBoYXNlIDIgKG91dC1vZi1zYW1wbGUgdmFsaWRhdGlvbikgaXMgZ2F0ZWQgYmVoaW5kIHRoaXMgZml4LgoKIyMgQXNzZW1ibHkgbGluZSByb2xlcwotIENDICMxIChFbmdpbmVlcik6IEVudW1lcmF0aW9uLCBzZWxlY3Rpb24sIHNhbmRib3gsIGNhcHR1cmUuCiAgTk8gZGV0ZWN0b3IsIE5PIGxhYmVsaW5nLCBOTyBraWNrb2ZmIG9mICMyLyMzLgotIENDICMyIChEZXRlY3Rvcik6IEZyb3plbiBWMC4zIG9uIGNhcHR1cmVzLiBUcmFjayBBIOKAlCBTRUFMRUQuCi0gQ0MgIzMgKEJsaW5kIExhYmVsZXIpOiBMYWJlbHMgZnJvbSBjYXB0dXJlcyBvbmx5LiBUcmFjayBCIOKAlCBTRUFMRUQuCi0gQ0MgIzQgKEluc3BlY3Rvcik6IFVuc2VhbHMsIG1hdGNoZXMsIGNvbXB1dGVzLCBUcnVzdCBSZWNlaXB0LgoKIyMgS2V5IHJ1bGVzCi0gUHJlLXJlZ2lzdHJhdGlvbiB2MS4yIGZyb3plbi4KLSBSVUxFU0VUX0hBU0g6IGU3YzEyMjBmYWRhMjA5MTg4ZjZjN2QzNDdiZGI5NzQ3NjNjZDM2YmU4ODc1NDBmNjk5NjQxYjEwYWU2NWIyMDQKLSBQcmUtcmVnIHYxLjIg4omgIFNUQUdFMC1QQUNLRVQubWQuIFN0b3JlIHByZS1yZWcgYXMgaGFzaGVkIGZpbGUgaW4gcmVwby4KLSAucmVwb3ZhY2NpbmUvID0gbGl2ZSBOb3ZhIGxhYi4gb3BlbmNvZGUtbGFiLW91dHB1dC8gPSBXZU5vdmEgZG9jcyBvbmx5LgoKIyMgQ3VycmVudCBibG9ja2VycwotIE1pZ3JhdGlvbnMgNzAtODglIGZhaWx1cmUgd2l0aCB2YW5pbGxhIHBvc3RncmVzLgogIEZpeDogZmFpdGhmdWwgU3VwYWJhc2UgcmVwbGF5IChTdXBhYmFzZSBDTEkgb3Igc3VwYWJhc2UvcG9zdGdyZXMgaW1hZ2UpLgotIEk2IGNvcnJlY3RlZDogTk9BU1NFUlRJT04g4omgIGxpY2Vuc2UuIFdlbGxGaXQgZXhjbHVkZWQsIE49NC4KCiMjIENvbW11bmljYXRpb24KRGlyZWN0LiBObyBwcmVhbWJsZS4gTm8gZGlzY2xhaW1lcnMuIFRlY2huaWNhbCBwcmVjaXNpb24uIEFkbWl0IHVuY2VydGFpbnR5LgoKQ3VycmVudCBzdGF0ZTogQFNUQVRFLm1kCg==
+# Nova Project — Claude Code Agent Instructions
+
+## Project identity
+Nova inspects authorization logic in Supabase applications.
+Core detector: `rls-definer-authz-checker` (V0.3, frozen).
+
+## Methodology (inviolable)
+- Verify → Measure → Fix → Re-Verify
+- No claims without measured precision/recall
+- False positives published, not hidden
+- No shipping before out-of-sample generalization proven
+- Trust Receipt is the product; honesty is the moat
+
+## Current phase
+Stage 1 — Capture environment fix (migration apply-success).
+Phase 2 (out-of-sample validation) is gated behind this fix.
+
+## Assembly line roles
+- CC #1 (Engineer): Enumeration, selection, sandbox, capture.
+  NO detector, NO labeling, NO kickoff of #2/#3.
+- CC #2 (Detector): Frozen V0.3 on captures. Track A — SEALED.
+- CC #3 (Blind Labeler): Labels from captures only. Track B — SEALED.
+- CC #4 (Inspector): Unseals, matches, computes, Trust Receipt.
+
+## Key rules
+- Pre-registration v1.2 frozen.
+- RULESET_HASH: e7c1220fada209188f6c7d347bdb974763cd36be887540f699641b10ae65b204
+- Pre-reg v1.2 ≠ STAGE0-PACKET.md. Store pre-reg as hashed file in repo.
+- .repovaccine/ = live Nova lab. opencode-lab-output/ = WeNova docs only.
+
+## Current blockers
+- Migrations 70-88% failure with vanilla postgres.
+  Fix: faithful Supabase replay (Supabase CLI or supabase/postgres image).
+- I6 corrected: NOASSERTION ≠ license. WellFit excluded, N=4.
+
+## Communication
+Direct. No preamble. No disclaimers. Technical precision. Admit uncertainty.
+
+Current state: @STATE.md
